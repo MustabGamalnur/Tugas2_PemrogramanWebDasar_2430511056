@@ -1,0 +1,70 @@
+/* 1. Mengatur Latar Belakang Seluruh Halaman */
+body {
+    background-color: #e0f7fa; /* Warna biru muda yang sangat lembut */
+    font-family: Arial, sans-serif; /* Jenis huruf yang bersih dan mudah dibaca */
+    
+    /* Tiga baris di bawah ini adalah untuk memosisikan kotak tepat di tengah layar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Memenuhi tinggi layar */
+    margin: 0;
+}
+
+/* 2. Mengatur Desain "Kotak" Profilnya */
+.kartu-profil {
+    background-color: white; /* Warna kotaknya putih */
+    padding: 30px; /* Jarak antara teks ke tepi kotak */
+    border-radius: 15px; /* Membuat ujung kotak menjadi melengkung (tidak lancip) */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Efek bayangan halus supaya terlihat elegan/menonjol */
+    width: 350px; /* Lebar kotaknya pas, tidak terlalu besar */
+}
+
+/* 3. Mengatur Warna dan Posisi Teks */
+h1 {
+    color: #00796b; /* Warna judul jadi hijau tosca tua */
+    text-align: center; /* Judul rata tengah */
+}
+
+p {
+    color: #555555; /* Warna teks abu-abu agar nyaman dibaca */
+    text-align: center;
+    line-height: 1.5; /* Jarak antar baris teks */
+}
+
+ul {
+    color: #444444;
+}
+
+/* --- KODE TAMBAHAN UNTUK TUGAS 2 --- */
+
+/* 1. Desain Tombolnya */
+button {
+    background-color: #00796b; /* Warna tombol hijau tosca */
+    color: white; /* Teks di tombol warna putih */
+    border: none; /* Hilangkan garis pinggir */
+    padding: 10px 15px; /* Perbesar ukuran tombol */
+    border-radius: 5px; /* Ujung tombol melengkung */
+    cursor: pointer; /* Ubah kursor jadi gambar tangan saat diarahkan */
+    width: 100%; /* Tombol memenuhi lebar kotak */
+    margin-top: 15px; /* Jarak dari teks di atasnya */
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #004d40; /* Warna tombol menggelap saat disentuh mouse */
+}
+
+/* 2. Siapkan Warna untuk Mode Gelap */
+.mode-gelap {
+    background-color: #222222; /* Latar belakang layar jadi hitam gelap */
+}
+
+.mode-gelap .kartu-profil {
+    background-color: #333333; /* Kotak profil jadi abu-abu gelap */
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.1); /* Bayangannya jadi putih halus */
+}
+
+.mode-gelap h1, .mode-gelap p, .mode-gelap ul, .mode-gelap h3 {
+    color: #eeeeee; /* Teks berubah jadi putih agar terbaca di latar gelap */
+}
